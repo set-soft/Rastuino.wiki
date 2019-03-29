@@ -18,7 +18,13 @@ La idea de integrarlo con Rasti es poder utilizar los motores, reductoras, engra
 
 ¡Claro que sí!
 
-Por un lado la empresa Rasti tiene kits de robótica educativos. Lamentablemente el producto se encuentra en una etapa en la que el objetivo es 
+Por un lado la empresa Rasti tiene kits de robótica educativos. Lamentablemente el producto se encuentra en una etapa en la que el objetivo es proveer a instituciones educativas, no a particulares. Por lo que, al menos por ahora, no es una opción.
+
+Por otro lado el proyecto [http://freesensors.com.ar/index.php FreeSensors] (ver también [https://sites.google.com/site/freesensors/principal esta página] y este [http://freesensors.blogspot.com/ blog]) es un trabajo genial de Mario A. Guerra. Mi exploración inicial se desvía un tanto de este proyecto ya que prefiero experimentar con otro tipo de conectores y soluciones. Muchísimas ideas de este proyecto están tomadas de FreeSensors.
+
+Así mismo hay varios sistemas modulares basados en Arduino, que si bien no integran con Rasti, podrían servir como base, entre ellos: [https://www.makeblock.com/ MakeBlock] y [http://educabot.org/educablocks/theme/index EducaBot].
+
+Por lo que este proyecto dista mucho de ser original. Es simplemente "otra posible solución", con sus ventajas y desventajas.
 
 ==Bloques constructivos==
 
