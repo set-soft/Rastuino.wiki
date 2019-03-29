@@ -1,0 +1,76 @@
+==Objetivo==
+
+Proveer de un sistema programable, capaz de leer sensores y accionar actuadores.
+
+==Requerimientos==
+
+Como la consigna del proyecto es usar Arduino este bloque debe estar basado en uno sistema compatible con Arduino.
+
+En los kits básicos de robótica es normal tener la posibilidad de controlar dos motores, que permite implementar un vehículo que avanza, retrocede y gira. Por lo que el controlador debería soportar al menos dos canales de motor.
+
+==Posibles tecnologías==
+
+Una posibilidad consistiría en utilizar el controlador básico de Educabot (U$S 26) o FreeSensors (U$S 21). Ambos necesitan algún complemento para manejar motores y utilizan conectores RJ-11.
+
+Otra opción es utilizar un Arduino UNO (U$S 9,5) y alguna placa adicional para los conectores.
+
+Tratando de buscar algo barato, como para una primer aproximación, y liviano aparece una tercera opción que es usar un Arduino NANO (U$S 5,5). 
+
+En cuanto al manejo de motores la solución de FreeSensors es un shield, cuyo costo es aprox. el mismo que el controlador. Esto lleva el costo de esta solución al entorno de los U$S 42. 
+
+Educabot parece no resolver el problema de los motores en la placa base y lo deja para que se resuelva "al estilo Arduino".
+
+Buscando placas en las tiendas especializadas en Arduino se pueden ver soluciones basadas en el L293D (U$S 4), el L298N (U$S 3,7) y el VNH2SP30 (U$S 13,4). El L293D es ampliamente usado, pero su uso es marginal ya que por especificación no soporta más de 600 mA y los motores de Rasti consumen esto de manera "normal" (con una hélice como carga), la corriente supera los 800 mA cuando se frenan (sin llegar a detenerlos). El L298N soporta 2 A y las placas lo usan con disipador, por lo que es más adecuado. El VNH2SP30 es una solución MOSFET que resulta muy eficiente, sin embargo es mucho más cara y trae otro problema: los motores y engranajes de Rasti normalmente funcionan con 1,5 o 3 V. Si se usa un L293 o un L298, que son bipolares, y los 6 o 7 V que se usaron para el Arduino los motores no reciben esos 6 o 7 V debido a que cae buena parte de la tensión en el driver. Usando el VNH2SP30 los motores se ven expuestos directamente a 6 o 7 V.
+
+==Implementaciones==
+
+===Rastuino NANO CPU v1===
+
+Es una implementación basada en el Arduino NANO v3. En realidad en el clón económico que se consigue en el mercado local y que usa el adaptador USB CH340. Para manejar los motores se seleccionó el L298N por ser económico y robusto, aunque poco eficiente en términos de manejo de energía.
+
+El montaje se realizó en una placa experimentadora, cortada a 10x6,5 cm.
+
+Para los conectores de señales se utilizaron Molex KK-100 (100 mils de separación con "espalda" para mantener la polaridad). Los actuadores usan de 2 pines, los sensores de 4 pines, el RS-232 de 5 pines y el SPI de 6 pines.
+
+Para los motores se utilizaron conectores de 2 pines, pero más robustos, con separación de 156 mils.
+
+El listado de materiales es:
+
+{| class="wikitable"
+!Parte
+!Costo (U$S)
+!Origen
+|-
+!Arduino NANO 
+||5,5||[http://www.electroship.com/index.php?id_product=261&controller=product&search_query=arduino+nano&results=3 Electroship]
+|-
+!L298N
+||3,7||[http://www.electroship.com/index.php?id_product=86&controller=product&search_query=l298n&results=10 Electroship]
+|-
+!Placa exp.
+||3,3||[https://candy-ho.com/producto/pcb-placa-experimental-doble-8x12-prototipos-electronica-fr4/ Candy-HO]
+|-
+!Tira 40 pines
+||0,4||[https://candy-ho.com/producto/tiras-de-40-pines-hembra-paso-2-54mm-recta-1-fila-arduino/ Candy-HO]
+|-
+!4x KK100-2
+||0,1||[http://www.sycelectronica.com.ar/articulo.php?codigo=WF2S SyC]
+|-
+!4x KK100-4
+||0,2||[http://www.sycelectronica.com.ar/articulo.php?codigo=WF4S SyC]
+|-
+!KK100-5
+||0,062||[http://www.sycelectronica.com.ar/articulo.php?codigo=WF5S SyC]
+|-
+!KK100-6
+||0,074||[http://www.sycelectronica.com.ar/articulo.php?codigo=WF6S SyC]
+|-
+!2x 2 pines 156 mils
+||0,08||[http://www.sycelectronica.com.ar/articulo.php?codigo=PW2S SyC]
+|-
+!Jack 2,5 mm
+||0,3||[http://www.sycelectronica.com.ar/articulo.php?codigo=DJK-04 SyC]
+|-
+!R 330 ohms
+||1,4||[http://www.sycelectronica.com.ar/articulo.php?codigo=CR25S-330 SyC]
+|}

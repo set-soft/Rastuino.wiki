@@ -24,6 +24,8 @@ La tercer opción es utilizar celdas de Li-ion, en particular las populares 1865
 
 Es una implementación basada en una única celda de Li-ion. Esta fuente incorpora un cargador USB y elevador de tensión ajustable, de manera tal que es posible configurarla para entregar una tensión constante, aún cuando la tensión de la pila vaya cayendo.
 
+Incluye un cargador de batería usando USB (conector micro-USB).
+
 Los componentes utilizados fueron los que se conseguían en las tiendas locales dedicadas a Arduino, resultando varios de ellos muy económicos. Los componentes usados son:
 
 {| class="wikitable"
@@ -53,8 +55,26 @@ Los componentes utilizados fueron los que se conseguían en las tiendas locales 
 ||8,95||
 |}
 
+Según lo indicado por el proveedor del step-up esta fuente puede entregar 2 A, y hasta 24 V. Para nuestra aplicación es conveniente ajustar el preset (azul) para que entregue una tensión entre 6,5 y 7 V.
+
+El cargador de batería puede entregar hasta 1 A, aunque lo común es que los puertos USB (y por ello muchos cargadores) estén limitados (por norma) a 0,5 A. Esto hace que la carga pueda tomar unas horas.
+
+La pila es "UltraFire", esta es una marca [https://batterybro.com/blogs/18650-wholesale-battery-reviews/18498987-the-ultrafire-18650-name-explained china genérica], e indica una capacidad de 8800 mAh. Esto es imposible y probablemente se encuentre en el entorno de 2000 mAh (ver [https://batterybro.com/blogs/18650-wholesale-battery-reviews/96816774-comparing-panasonic-a-panasonic-b-sanyo-and-ultrafire-cells comparación]). La experiencia de mis colegas indica que es adecuada para aplicaciones de robótica educativa. Probé cargarla con 560 mA durante 30 minutos y la tensión no cayó de 3,2 V (3,7 V es la nominal y 2,15 V es totalmente descargada).
+
+El conjunto final es compacto y liviano, ofreciendo una autonomía razonable y la comodidad de carga usando USB. Adicionalmente la tensión de salida es estable, aún cuando la batería se descargue a niveles bastante bajos. Esto no sucede con soluciones que no incorporen un regulador.
+
 Diagrama de conexiones:
 
 [[imagenes/Power_1.png]]
 
+Foto de las placas interconectadas
 
+[[imagenes/Suelto_1.jpg]]
+
+Foto en una caja hecha con Rasti
+
+[[imagenes/Armado_1.jpg]]
+
+Foto de la caja cerrada
+
+[[imagenes/Cerrado_1.jpg]]
