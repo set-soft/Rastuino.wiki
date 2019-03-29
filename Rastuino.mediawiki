@@ -24,8 +24,11 @@ Por otro lado el proyecto [http://freesensors.com.ar/index.php FreeSensors] (ver
 
 Así mismo hay varios sistemas modulares basados en Arduino, que si bien no integran con Rasti, podrían servir como base, entre ellos: [https://www.makeblock.com/ MakeBlock] y [http://educabot.org/educablocks/theme/index EducaBot].
 
-Por lo que este proyecto dista mucho de ser original. Es simplemente "otra posible solución", con sus ventajas y desventajas.
+Por lo que este proyecto dista mucho de ser original. Es simplemente "otra posible solución", con sus ventajas y desventajas. Como ingeniero en electrónica me gusta experimentar y buscar soluciones alternativas.
 
 ==Bloques constructivos==
 
-El primer bloque que decidí
+Todo sistema más o menos complejo se compone de sub-sistemas más simples. Siendo Rastuino un sistema modular es lógico que esté compuesto por varios sub-sistemas. La siguiente es una lista de sub-sistemas encarados:
+
+# [[Fuente de alimentación]]
+# [[CPU de control]]
