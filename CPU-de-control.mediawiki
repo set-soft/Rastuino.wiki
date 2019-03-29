@@ -34,6 +34,8 @@ Para los conectores de señales se utilizaron Molex KK-100 (100 mils de separaci
 
 Para los motores se utilizaron conectores de 2 pines, pero más robustos, con separación de 156 mils.
 
+A todas las líneas de señal (no motores, ni Vcc, ni GND) disponibles al exterior se les agregó un resistor en serie de 330 ohms. La finalidad de este resistor es limitar la corriente de cortocircuito a 15 mA. Al mismo tiempo, si se desea encender un LED con una salida basta conectar el LED en forma directa, ya que la corriente resultante es del orden de 10 mA.
+
 El listado de materiales es:
 
 {| class="wikitable"
@@ -73,4 +75,19 @@ El listado de materiales es:
 |-
 !R 330 ohms
 ||1,4||[http://www.sycelectronica.com.ar/articulo.php?codigo=CR25S-330 SyC]
+|-
+!Total
+!15,12
+!
 |}
+
+Diagrama de conexiones:
+
+[[imagenes/Test_1.png]]
+
+Foto del conjunto armado dentro de una caja hecha con Rasti:
+
+[[imagenes/Test_1_1.jpg]]
+
+
+
