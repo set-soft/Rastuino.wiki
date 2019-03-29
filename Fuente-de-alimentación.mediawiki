@@ -44,7 +44,7 @@ Los componentes utilizados fueron los que se conseguían en las tiendas locales 
 ||4,8||[https://candy-ho.com/producto/pila-bateria-18650-recargable-3-7v-8800mah-li-ion-robot/ Candy-HO]
 |-
 !Interruptor
-|| ||Uno cualquiera
+|| - ||Uno cualquiera
 |-
 !Jack 2,5 mm
 ||0,25||[http://www.sycelectronica.com.ar/articulo.php?codigo=C-ALI-MCAB-2.5 SyC]
@@ -55,6 +55,6 @@ Los componentes utilizados fueron los que se conseguían en las tiendas locales 
 
 Diagrama de conexiones:
 
-[[Power_1.png]]
+[[imagenes/Power_1.png]]
 
 
