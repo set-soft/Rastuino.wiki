@@ -21,3 +21,37 @@ La tercer opción es utilizar celdas de Li-ion, en particular las populares 1865
 ==Implementaciones==
 
 ===Rastuino Power v1===
+
+Es una implementación basada en una única celda de Li-ion. Esta fuente incorpora un cargador USB y elevador de tensión ajustable, de manera tal que es posible configurarla para entregar una tensión constante, aún cuando la tensión de la pila vaya cayendo.
+
+Los componentes utilizados fueron los que se conseguían en las tiendas locales dedicadas a Arduino, resultando varios de ellos muy económicos. Los componentes usados son:
+
+{| class="wikitable"
+!Parte
+!Costo (U$S)
+!Origen
+|-
+!Portapilas para pilas 18650
+||1,4||[https://candy-ho.com/producto/porta-pilas-baterias-pila-bateria-18650-para-una-bateria/ Candy-HO]
+|-
+!Cargador Li-ion (TP4056)
+||1,4||[https://candy-ho.com/producto/tp4056-c-protec-cargador-bateria-18650-micro-usb-arduino/ Candy-HO]
+|-
+!Step-up (MT3608)
+||1,1||[https://candy-ho.com/producto/fuente-step-up-mt3608-dc-dc-booster-hasta-28v-arduino-candy/ Candy-HO]
+|-
+!Pila 18650
+||4,8||[https://candy-ho.com/producto/pila-bateria-18650-recargable-3-7v-8800mah-li-ion-robot/ Candy-HO]
+|-
+!Interruptor
+|| ||Uno cualquiera
+|-
+!Jack 2,5 mm
+||0,25||[http://www.sycelectronica.com.ar/articulo.php?codigo=C-ALI-MCAB-2.5 SyC]
+|-
+!Total
+||8,95||
+|}
+
+
+
