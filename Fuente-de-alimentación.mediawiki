@@ -24,6 +24,8 @@ La tercer opción es utilizar celdas de Li-ion, en particular las populares 1865
 
 Es una implementación basada en una única celda de Li-ion. Esta fuente incorpora un cargador USB y elevador de tensión ajustable, de manera tal que es posible configurarla para entregar una tensión constante, aún cuando la tensión de la pila vaya cayendo.
 
+Incluye un cargador de batería usando USB (conector micro-USB).
+
 Los componentes utilizados fueron los que se conseguían en las tiendas locales dedicadas a Arduino, resultando varios de ellos muy económicos. Los componentes usados son:
 
 {| class="wikitable"
@@ -57,4 +59,14 @@ Diagrama de conexiones:
 
 [[imagenes/Power_1.png]]
 
+Foto de las placas interconectadas
 
+[[imagenes/Suelto_1.jpg]]
+
+Foto en una caja hecha con Rasti
+
+[[imagenes/Armado_1.jpg]]
+
+Foto de la caja cerrada
+
+[[imagenes/Cerrado_1.jpg]]
