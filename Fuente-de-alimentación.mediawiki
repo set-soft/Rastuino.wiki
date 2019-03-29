@@ -53,5 +53,8 @@ Los componentes utilizados fueron los que se conseguían en las tiendas locales 
 ||8,95||
 |}
 
+Diagrama de conexiones:
+
+[[Power_1.png]]
 
 
