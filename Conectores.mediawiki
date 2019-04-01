@@ -21,11 +21,15 @@ En ambas soluciones es necesario disponer de herramientas especiales para el arm
 
 ===Conectores Rastuino v1===
 
+Se trató de diferenciar la funcionalidad usando conectores diferentes, ya sea por la forma, el paso y/o el número de pines. Evitando de esta manera posibles confusiones que llevaran a dañar algún circuito.
+
 Los conectores de Rastuino v1 se seleccionaron de la siguiente manera:
 
 ====Alimentación====
 
 La conexión entre la [[Fuente-de-alimentación#Rastuino_Power_v1|fuente de alimentación]] y la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]] se hace con un plug/jack de 2,5 mm. Esto es lo que usan los Arduino UNO y similares. De esta manera es posible alimentar la CPU con la misma fuente que se alimentaría a un Arduino UNO.
+
+El pin central es el positivo y el externo el negativo.
 
 [[imagenes/plug.jpg]]
 [[imagenes/jack.jpg]]
@@ -52,4 +56,70 @@ Para las salidas digitales se usan conectores de 2 pines con 0,1" (2,54 mm) de s
 |}
 
 [[imagenes/molex-2.jpg]]
+
+====Sensores digitales====
+
+Para los sensores se usan conectores de 4 pines con 0,1" (2,54 mm) de separación y polarizados (p.e. Molex KK 254). Viéndolos de frente y contando de izquierda a derecha la asignación es:
+
+{| class="wikitable"
+!Pin
+!Función
+|-
+||1||5 V
+|-
+||2||Salida digital
+|-
+||3||Entrada
+|-
+||4||Tierra (GND)
+|}
+
+La salida digital puede ser compartida con un conector de 2 pines contiguo. En ese caso sólo uno de los conectores puede usarse a la vez, salvo que el sensor explícitamente diga lo contrario.
+
+[[imagenes/molex-4.jpg]]
+
+====RS-232====
+
+Para los puertos RS-232 (niveles TTL) se usan conectores de 5 pines con 0,1" (2,54 mm) de separación y polarizados (p.e. Molex KK 254). Viéndolos de frente y contando de izquierda a derecha la asignación es:
+
+{| class="wikitable"
+!Pin
+!Función
+|-
+||1||5 V
+|-
+||2||TX
+|-
+||3||RX
+|-
+||4||No conectar
+|-
+||5||Tierra (GND)
+|}
+
+[[imagenes/molex-5.jpg]]
+
+====SPI====
+
+Para los puertos SPI se usan conectores de 5 pines con 0,1" (2,54 mm) de separación y polarizados (p.e. Molex KK 254). Viéndolos de frente y contando de izquierda a derecha la asignación es:
+
+{| class="wikitable"
+!Pin
+!Función
+|-
+||1||5 V
+|-
+||2||/CS
+|-
+||3||MOSI
+|-
+||4||MISO
+|-
+||5||CLK
+|-
+||6||Tierra (GND)
+|}
+
+[[imagenes/molex-6.jpg]]
+
 
