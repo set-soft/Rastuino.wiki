@@ -28,7 +28,11 @@ Por lo que este proyecto dista mucho de ser original. Es simplemente "otra posib
 
 ==Bloques constructivos==
 
-Todo sistema más o menos complejo se compone de sub-sistemas más simples. Siendo Rastuino un sistema modular es lógico que esté compuesto por varios sub-sistemas. La siguiente es una lista de sub-sistemas encarados:
+Todo sistema más o menos complejo se compone de sub-sistemas más simples. Siendo Rastuino un sistema modular es lógico que esté compuesto por varios sub-sistemas. 
+
+La interconexión entre estos sub-sistemas es un detalle importante que se discute en la página [[Conectores]].
+
+La siguiente es una lista de sub-sistemas encarados:
 
 # [[Fuente de alimentación]]
 # [[CPU de control]]
