@@ -85,6 +85,8 @@ Diagrama de conexiones:
 
 [[imagenes/Test_1.png]]
 
+Para ver la imagen con mejor resolución se la puede abrir en otra ventana. Para mayor detalle del diagrama de conexiones visitar [http://fritzing.org/projects/rastuino-nano-cpu-v1 Fritzing].
+
 Foto del conjunto armado dentro de una caja hecha con Rasti:
 
 [[imagenes/Test_1_1.jpg]]
