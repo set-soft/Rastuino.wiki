@@ -27,6 +27,9 @@ Los conectores de Rastuino v1 se seleccionaron de la siguiente manera:
 
 La conexión entre la [[Fuente-de-alimentación#Rastuino_Power_v1|fuente de alimentación]] y la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]] se hace con un plug/jack de 2,5 mm. Esto es lo que usan los Arduino UNO y similares. De esta manera es posible alimentar la CPU con la misma fuente que se alimentaría a un Arduino UNO.
 
+[[imagenes/plug.jpg]]
+[[imagenes/jack.jpg]]
+
 ====Motores====
 
 Los motores son un caso especial. El principal problema es que su sentido de giro debe poderse invertir, lo que implica una inversión de polaridad. Esto implica el riesgo de aplicar tensiones negativas, que son sumamente destructivas para muchos periféricos.
