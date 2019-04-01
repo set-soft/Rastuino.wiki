@@ -38,3 +38,18 @@ Para evitar este problema se seleccionó un conector de un paso diferente al usa
 
 [[imagenes/conector_2x156.jpg]]
 
+====Salidas digitales====
+
+Para las salidas digitales se usan conectores de 2 pines con 0,1" (2,54 mm) de separación y polarizados (p.e. Molex KK 254). Viéndolos de frente y contando de izquierda a derecha la asignación es:
+
+{| class="wikitable"
+!Pin
+!Función
+|-
+||1||Salida digital
+|-
+||2||Tierra (GND)
+|}
+
+[[imagenes/molex-2.jpg]]
+
