@@ -52,7 +52,7 @@ Los componentes utilizados fueron los que se conseguían en las tiendas locales 
 ||0,25||[http://www.sycelectronica.com.ar/articulo.php?codigo=C-ALI-MCAB-2.5 SyC]
 |-
 !Total
-||8,95||
+!8,95||
 |}
 
 Según lo indicado por el proveedor del step-up esta fuente puede entregar 2 A, y hasta 24 V. Para nuestra aplicación es conveniente ajustar el preset (azul) para que entregue una tensión entre 6,5 y 7 V.
@@ -66,6 +66,8 @@ El conjunto final es compacto y liviano, ofreciendo una autonomía razonable y l
 Diagrama de conexiones:
 
 [[imagenes/Power_1.png]]
+
+Para ver la imagen con mejor resolución se la puede abrir en otra ventana. Para mayor detalle del diagrama de conexiones visitar [http://fritzing.org/projects/rastuino-power-v1 Fritzing].
 
 Foto de las placas interconectadas
 
