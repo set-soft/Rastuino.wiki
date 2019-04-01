@@ -1,0 +1,37 @@
+==Objetivo==
+
+Interconectar eléctricamente los diferentes bloques electrónicos que componen el sistema.
+
+==Requerimientos==
+
+Los conectores deben ser simples, livianos y económicos. Evitando que se desconecten con facilidad o que el usuario dañe la electrónica al realizar conexiones equivocadas.
+
+==Posibles tecnologías==
+
+Las versiones actuales de [https://en.wikipedia.org/wiki/Lego_Mindstorms_NXT#Connector Lego], así como [http://freesensors.com.ar/index.php FreeSensors], [https://www.makeblock.com/ MakeBlock] y [http://educabot.org/educablocks/theme/index EducaBot], utilizan conectores RJ-11 (6P6C). Estos conectores son usados en telefonía. Entre los problemas identificados en esta tecnología están: 
+
+* Falta de estandarización, cada proyecto asigna los pines a su criterio
+* El mismo conector se usa para funcionalidades diferentes. Esto lleva a la necesidad de usar códigos de colores o restricciones tipo "sólo los conectores superiores pueden...". Aparejado a esto suele venir un problema: si el usuario no respeta el código de colores (u otra restricción) puede dañar los bloques.
+
+Otra alternativa es usar hileras de pines con polaridad, como por ejemplo la línea [https://www.molex.com/molex/products/group?key=kk_interconnect_solutions&channel=products Molex KK]. Para diferenciar la funcionalidad de cada conector se puede elegir un número diferente de pines, en lugar de un color, y/o una separación de pines diferente. Estos conectores son fáciles de conseguir y son muy económicos.
+
+En ambas soluciones es necesario disponer de herramientas especiales para el armado de los cables.
+
+==Implementaciones==
+
+===Conectores Rastuino v1===
+
+Los conectores de Rastuino v1 se seleccionaron de la siguiente manera:
+
+====Alimentación====
+
+La conexión entre la [[Fuente-de-alimentación#Rastuino_Power_v1|fuente de alimentación]] y la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]] se hace con un plug/jack de 2,5 mm. Esto es lo que usan los Arduino UNO y similares. De esta manera es posible alimentar la CPU con la misma fuente que se alimentaría a un Arduino UNO.
+
+====Motores====
+
+Los motores son un caso especial. El principal problema es que su sentido de giro debe poderse invertir, lo que implica una inversión de polaridad. Esto implica el riesgo de aplicar tensiones negativas, que son sumamente destructivas para muchos periféricos.
+
+Para evitar este problema se seleccionó un conector de un paso diferente al usado para las otras señales. El conector seleccionado es de dos pines, con polaridad y paso de 0,156" (3,96 mm).
+
+[[imagenes/conector_2x156.jpg]]
+
