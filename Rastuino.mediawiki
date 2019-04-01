@@ -10,7 +10,7 @@ Porque es lo que tuve de niño, y es lo que tiene mi hijo.
 
 La principal motivación de este proyecto es enseñarle algo de robótica a mi hijo de 10 años. Mi dedicación a este proyecto dependerá de cuánto le guste a mi hijo.
 
-El costo en Argentina de un kit de robótica básico es de uno U$S 100, un tanto caro para la economía actual, y son muy limitados. Algo como el Lego Mindstorm ronda los U$S 420, y sigue siendo limitado para mi gusto. Como todavía no se cuánto le interese este tipo de cosas a mi hijo preferí no invertir grandes sumas de dinero.
+El costo en Argentina de un kit de robótica básico es de unos U$S 100, un tanto caro para la economía actual, y son muy limitados. Algo como el Lego Mindstorm ronda los U$S 420, y sigue siendo limitado para mi gusto. Como todavía no se cuánto le interese este tipo de cosas a mi hijo preferí no invertir grandes sumas de dinero.
 
 La idea de integrarlo con Rasti es poder utilizar los motores, reductoras, engranajes, etc. que ya poseemos y poder tener libertad de construir todo tipo de formas.
 
