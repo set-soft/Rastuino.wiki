@@ -26,5 +26,5 @@ Usando dos motores Tz 10, con sus respectivas reductoras Tz 19 y ruedas T40/T41 
 
 Este triciclo puede controlarse utilizando el L298N que incluye la CPU. Los siguientes son ejemplos de pruebas realizadas:
 
-# [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_3/Motor_3.ino Avance y zig-zag]]
-# [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_4/Motor_4.ino Avance, giro 180º y volver]]
+# [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_3/Motor_3.ino Avance y zig-zag]
+# [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_4/Motor_4.ino Avance, giro 180º y volver]
