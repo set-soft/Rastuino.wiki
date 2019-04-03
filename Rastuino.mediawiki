@@ -36,3 +36,8 @@ La siguiente es una lista de sub-sistemas encarados:
 
 # [[Fuente de alimentación]]
 # [[CPU de control]]
+
+==Ejemplos de uso==
+
+# [[Encendiendo un LED]]
+# [[Vehículo de 3 ruedas]]
