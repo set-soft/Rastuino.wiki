@@ -1,0 +1,30 @@
+=Introducción=
+
+En robótica educativa cuando se quiere hacer un vehículo simple, pero que pueda avanzar, retroceder y girar, se recurre a una especie de triciclo. Cada una de las ruedas traseras es controlada por un motor independiente, y la rueda delantera se la deja que "gire loca" (es un simple punto de apoyo).
+
+=Modelo=
+
+Usando dos motores Tz 10, con sus respectivas reductoras Tz 19 y ruedas T40/T41 podemos armar un modelo como el siguiente:
+
+[[imagenes/Triciclo_v1_1_1_640.jpg]] 
+
+[https://raw.githubusercontent.com/wiki/set-soft/Rastuino/imagenes/Triciclo_v1_1_1.jpg imagen grande]
+
+[[imagenes/Triciclo_v1_1_2_640.jpg]]
+
+[https://raw.githubusercontent.com/wiki/set-soft/Rastuino/imagenes/Triciclo_v1_1_2.jpg imagen grande]
+
+[[imagenes/Triciclo_v1_1_3_640.jpg]]
+
+[https://raw.githubusercontent.com/wiki/set-soft/Rastuino/imagenes/Triciclo_v1_1_3.jpg imagen grande]
+
+[[imagenes/Triciclo_v1_1_4_640.jpg]]
+
+[https://raw.githubusercontent.com/wiki/set-soft/Rastuino/imagenes/Triciclo_v1_1_4.jpg imagen grande]
+
+=Código=
+
+Este triciclo puede controlarse utilizando el L298N que incluye la CPU. Los siguientes son ejemplos de pruebas realizadas:
+
+# [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_3/Motor_3.ino Avance y zig-zag]]
+# [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_4/Motor_4.ino Avance, giro 180º y volver]]
