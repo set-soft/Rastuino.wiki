@@ -1,0 +1,28 @@
+Una tarea muy simple es tratar de encender un LED. Si es la primera vez que usamos Arduino lo más recomendable es seguir un tutorial y usar el ejemplo que se encuentra en el menú <code>Archivos | Ejemplos | 01.Basics | Blink</code>. Este ejemplo hace destellar el LED interno del Arduino NANO.
+
+Como siguiente tarea podemos conectar un LED en el primer puerto de la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]]. El positivo se conecta al pin 1 y el negativo al pin 2 (ver [[Conectores#Salidas_digitales|Conectores]]).
+
+La salida digital de este puerto es la 10, por lo que el código quedaría:
+
+<pre>
+/*
+  Ejemplo básico para destellar un LED.
+  La salida 10 es la primer salida digital del Rastuino (cercana al USB del
+  Arduino NANO)
+ */
+
+void setup()
+{
+ pinMode(10,OUTPUT);
+}
+
+void loop() 
+{
+ digitalWrite(10,LOW);
+ delay(500);
+ digitalWrite(10,HIGH);
+ delay(500);
+}
+</pre>
+
+Otros ejemplos similares los podemos encontrar en: [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Destello_1/Destello_1.ino Destello 1] y [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Destello_2/Destello_2.ino Destello 2].
