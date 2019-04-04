@@ -49,7 +49,7 @@ Una vez secado el pegamento podremos desconectar el cable. Lamentablemente esta 
 =Ejemplos de uso=
 
 # [[Encendiendo un LED]]
-
+# [[Encendiendo 3 LEDs]]
 
 
 
