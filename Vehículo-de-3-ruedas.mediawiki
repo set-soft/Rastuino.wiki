@@ -4,11 +4,16 @@ En robótica educativa cuando se quiere hacer un vehículo simple, pero que pued
 
 =Modelo=
 
+Nota: Este modelo no está optimizado. Puedo subir más detalles si es necesario.
+
 Usando dos motores Tz 10, con sus respectivas reductoras Tz 19 y ruedas T40/T41 podemos armar un modelo como el siguiente:
 
 [[imagenes/Triciclo_v1_1_1_640.jpg]] 
 
-[https://raw.githubusercontent.com/wiki/set-soft/Rastuino/imagenes/Triciclo_v1_1_1.jpg imagen grande]
+Para ver la imagen más grande usar este [https://raw.githubusercontent.com/wiki/set-soft/Rastuino/imagenes/Triciclo_v1_1_1.jpg enlace].
+
+La caja de la derecha, con tapa amarilla, es la [[CPU-de-control#Rastuino_NANO_CPU_v1
+|CPU]] y la caja de la izquierda, al medio del vehículo, es la [[Fuente-de-alimentación#Rastuino_Power_v1|fuente de alimentación]].
 
 [[imagenes/Triciclo_v1_1_2_640.jpg]]
 
