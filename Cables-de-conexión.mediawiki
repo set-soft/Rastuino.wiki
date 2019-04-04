@@ -1,0 +1,15 @@
+=Introducción=
+
+Esta página contiene algunos detalles sobre los cables utilizados para los diferentes [[Conectores|conectores]] del proyecto.
+
+=Cables para los Molex KK 254=
+
+Las [[Conectores#Salidas_digitales|salidas digitales]], los [[Conectores#Sensores_digitales|sensores digitales]], el [[Conectores#RS232|RS-232]] y el [[Conectores#SPI|SPI]] utilizan conectores tipo Molex KK 254.
+
+Para armar los cables es posible reciclar viejos cables IDE paralelo:
+
+[[imagenes/Cable_PIDE.jpg]]
+
+Estos cables son de 40 hilos, de los que podemos separar dos o más para armar nuestros cables.
+
+Lamentablemente el armado de los conectores implica el uso de pinzas especiales para "crimpear" los terminales. Estas son las recomendaciones de Molex para crimpear correctamente los terminales [https://www.molex.com/tnotes/crimp.html Recomendaciones].
