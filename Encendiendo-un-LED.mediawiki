@@ -1,6 +1,6 @@
 Una tarea muy simple es tratar de encender un LED. Si es la primera vez que usamos Arduino lo más recomendable es seguir un tutorial y usar el ejemplo que se encuentra en el menú <code>Archivos | Ejemplos | 01.Basics | Blink</code>. Este ejemplo hace destellar el LED interno del Arduino NANO.
 
-Como siguiente tarea podemos conectar un LED en el primer puerto de la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]]. El positivo se conecta al pin 1 y el negativo al pin 2 (ver [[Conectores#Salidas_digitales|Conectores]]).
+Como siguiente tarea podemos conectar un LED en el primer puerto de la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]]. El positivo se conecta al pin 1 y el negativo al pin 2 (ver [[Conectores#Salidas_digitales|Conectores]]). Podemos utilizar el [[Bloque LED]].
 
 La salida digital de este puerto es la 10, por lo que el código quedaría:
 
