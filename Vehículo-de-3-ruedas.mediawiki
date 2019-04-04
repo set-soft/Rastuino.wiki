@@ -27,6 +27,12 @@ La caja de la derecha, con tapa amarilla, es la [[CPU-de-control#Rastuino_NANO_C
 
 [https://raw.githubusercontent.com/wiki/set-soft/Rastuino/imagenes/Triciclo_v1_1_4.jpg imagen grande]
 
+<a href="https://youtu.be/SOHYdWvbBzQ">
+[[imagenes/video_triciclo_1.jpg]]
+</a>
+
+[https://youtu.be/SOHYdWvbBzQ Video del triciclo en movimiento]
+
 =Código=
 
 Este triciclo puede controlarse utilizando el L298N que incluye la CPU. Los siguientes son ejemplos de pruebas realizadas:
