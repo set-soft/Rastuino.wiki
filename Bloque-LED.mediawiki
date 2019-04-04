@@ -1,0 +1,56 @@
+=Descripción=
+
+Un bloque básico muy útil es el que contiene un diodo LED (Diodo Emisor de Luz). Este bloque se puede usar para una indicación visual. 
+
+Este bloque es el equivalente a la [https://sites.google.com/site/freesensors/actuadores/luz-led?authuser=0 Luz LED] de FreeSensors.
+
+=Detalles de diseño=
+
+Este bloque se puede conectar a una [[Conectores#Salidas_digitales|salida digital]], por lo que sólo necesita de dos pines. 
+
+Debido a que la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]] utiliza resistores limitadores en todas las salidas no es necesario ningún resistor adicional. Los resistores limitadores de la primer versión del Rastuino son de 330 ohms, con lo que nos queda una corriente de aproximadamente 10 mA en el LED. Esta es una corriente suficiente para que el LED encienda. Su luminosidad dependerá del tipo de LED (por ejemplo: color) y su eficiencia lumínica.
+
+Se seleccionó LEDs de 3 mm de diámetro, para no tener que eliminar el anclaje de la pieza T1 de Rasti.
+
+=Modelo terminado=
+
+[[imagenes/LED_armado.jpg]]
+
+[[imagenes/LED_3_colores.jpg]]
+
+=Detalles constructivos=
+
+[[imagenes/LED_Conector.jpg]]
+
+Ventana calada con mini torno, para el conector Molex KK 254 de 2 pines.
+
+[[imagenes/LED_agujero.jpg]]
+
+Agujero de 3 mm, al costado para no interferir con el anclaje de la T1.
+
+[[imagenes/LED_soldado.jpg]]
+
+LED soldado al conector. Los terminales se cortaron con 2 cm de largo.
+
+[[imagenes/LED_presentado.jpg]]
+
+LED colocado en el interior de la T1, haciendo tope contra el agujero de 3 mm.
+
+[[imagenes/LED_conectado.jpg]]
+
+LED conectado a un [[Cables de conexión|cable]] de 2 pines. Antes de pegarlo.
+
+[[imagenes/LED_sellado.jpg]]
+
+LED ya fijado con una "hot glue gun". Antes que el pegamento seque es posible repasarlo para quitar el excedente. Mientras el pegamento seca es recomendable encastrar la T1 contra otra pieza, para empujar el pegamento. 
+
+Una vez secado el pegamento podremos desconectar el cable. Lamentablemente esta operación no es muy cómoda, hay que hacer fuerza con una pinza. Por esta razón es que se recomienda no conectar y desconectar el cable todo el tiempo, sólo si necesitamos reemplazarlo por uno más largo o más corto.
+
+=Ejemplos de uso=
+
+# [[Encendiendo un LED]]
+
+
+
+
+
