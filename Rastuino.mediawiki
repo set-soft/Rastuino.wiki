@@ -41,4 +41,5 @@ La siguiente es una lista de sub-sistemas encarados:
 ==Ejemplos de uso==
 
 # [[Encendiendo un LED]]
+# [[Encendiendo 3 LEDs]]
 # [[Vehículo de 3 ruedas]]
