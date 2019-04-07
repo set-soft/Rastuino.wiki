@@ -39,3 +39,7 @@ void loop()
 }
 </pre>
 
+Este ejemplo se puede descargar de GitHub: [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Destello_1/Destello_3.ino Destello 3].
+
+Un ejemplo similar, pero con un comportamiento al estilo de un semáforo [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Destello_2/Semaforo_1/Semaforo_1.ino Semáforo 1].
+
