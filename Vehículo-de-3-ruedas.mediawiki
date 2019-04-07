@@ -39,3 +39,5 @@ Este triciclo puede controlarse utilizando el L298N que incluye la CPU. Los sigu
 
 # [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_3/Motor_3.ino Avance y zig-zag]
 # [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_4/Motor_4.ino Avance, giro 180º y volver]
+# [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_5/Motor_5.ino Esperar a que se presione un pulsador, luego avance, giro 180º y volver]
+# [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Motor_6/Motor_6.ino Indicar en un LED que se está esperando a que se presione un pulsador, luego avance, giro 180º y volver]
