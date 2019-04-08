@@ -37,6 +37,7 @@ La siguiente es una lista de sub-sistemas encarados:
 # [[Fuente de alimentación]]
 # [[CPU de control]]
 # [[Bloque LED]]
+# [[Bloque Pulsador]]
 
 ==Ejemplos de uso==
 
