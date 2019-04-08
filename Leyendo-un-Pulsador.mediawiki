@@ -1,0 +1,26 @@
+Una vez que podemos [[Encendiendo un LED|encender un LED]] el siguiente paso de interacción simple es poder leer un pulsador.
+
+Para esto usaremos un [[Bloque LED]] y un [[Bloque Pulsador]]. El bloque LED usa un conector de dos pines, por ser una salida, pero el bloque pulsador utiliza uno de 4 pines. Estos dos bloques tienen la particularidad de poder compartir un mismo canal, por lo que es posible conectar ambos al canal 1 de la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]].
+
+El siguiente código enciende el LED mientras mantengamos presionado el pulsador:
+
+<pre>
+int SAL1=10;
+int ENT1=14;
+
+void setup()
+{
+ pinMode(SAL1,OUTPUT);
+ pinMode(ENT1,INPUT);
+}
+
+void loop() 
+{
+ int val; /* Variable para retener el valor leido */
+ 
+ val=digitalRead(ENT1); /* Leer la entrada*/
+ digitalWrite(SAL1,val); /* Copiarlo a la salida 1 */
+}
+</pre>
+
+Una variante de este código se puede encontrar en [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Pulsador_1/Pulsador_1.ino Pulsador 1]
