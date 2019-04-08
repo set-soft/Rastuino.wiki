@@ -44,3 +44,5 @@ La siguiente es una lista de sub-sistemas encarados:
 # [[Encendiendo un LED]]
 # [[Encendiendo 3 LEDs]]
 # [[Vehículo de 3 ruedas]]
+# [[Leyendo un Pulsador]]
+# [[Vehículo de 3 ruedas con detección de colisión (Pulsador)]]
