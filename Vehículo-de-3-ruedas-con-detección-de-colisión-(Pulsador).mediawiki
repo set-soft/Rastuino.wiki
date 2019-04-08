@@ -1,0 +1,25 @@
+=Introducción=
+
+Esta es una variante del [[Vehículo de 3 ruedas]] que aprovecha la funcionalidad del [[Bloque Pulsador]] para detectar colisiones y así poder tomar acciones en consecuencia.
+
+En este modelo agregamos un pulsador para indicar que queremos comenzar, no es necesario ''resetear'' la CPU. Para detectar la colisión agregamos una especie de paragolpes que utiliza dos pulsadores, si cualquiera de ellos es presionado sabremos que hemos colisionado.
+
+=Modelo=
+
+El modelo base corresponde al [[Vehículo de 3 ruedas]]. Al mismo se le agregó el paragolpes antes mencionado, quedando el siguiente modelo:
+
+[[imagenes/Triciclo_v1p_1_1.jpg]]
+
+[[imagenes/Triciclo_v1p_1_2.jpg]]
+
+Detalle del paragolpes y del pulsador de arranque.
+
+[[imagenes/Triciclo_v1p_1_3.jpg]]
+
+Esta imagen muestra el uso de dos pulsadores en el paragolpes.
+
+Para mayor detalle del paragolpes ver: [[Detalle del paragolpes detector de colisión]]
+
+=Código=
+
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/Motor_7 Avanzar hasta detectar colisión]
