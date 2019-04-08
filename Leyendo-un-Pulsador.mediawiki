@@ -1,6 +1,6 @@
 Una vez que podemos [[Encendiendo un LED|encender un LED]] el siguiente paso de interacción simple es poder leer un pulsador.
 
-Para esto usaremos un [[Bloque LED]] y un [[Bloque Pulsador]]. El bloque LED usa un conector de dos pines, por ser una salida, pero el bloque pulsador utiliza uno de 4 pines. Estos dos bloques tienen la particularidad de poder compartir un mismo canal, por lo que es posible conectar ambos al canal 1 de la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]].
+Para esto usaremos un [[Bloque LED]] y un [[Bloque Pulsador]]. El bloque LED usa un conector de [[Conectores#Salidas_digitales|dos pines]], por ser una salida, pero el bloque pulsador utiliza uno de [[Conectores#Sensores_digitales|cuatro pines]]. Estos dos bloques tienen la particularidad de poder compartir un mismo canal, por lo que es posible conectar ambos al canal 1 de la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]].
 
 El siguiente código enciende el LED mientras mantengamos presionado el pulsador:
 
