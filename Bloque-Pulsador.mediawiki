@@ -1,0 +1,90 @@
+=Descripción=
+
+Uno de los elementos más simples de entrada es el pulsador. El mismo nos permite realizar una petición a nuestro sistema, por ejemplo indicarle que arranque.
+
+Este bloque es el equivalente a la [https://sites.google.com/site/freesensors/sensores/pulsador?authuser=0 Sensor de Toque] de FreeSensors.
+
+=Detalles de diseño=
+
+Uno de los usos de este bloque es el de detectar colisiones de una manera muy simple. Por esta razón se seleccionó un pulsador del tipo ''tactile''. Los mismos son pequeños y tienen un recorrido corto.
+
+En Rastuino v1 los sensores utilizan un conector de [[Conectores#Sensores_digitales|4 pines]], el mismo incluye Vcc y GND, junto con una entrada y una salida. En este caso no es necesaria la salida, por lo que este bloque puede compartir el canal con una salida.
+
+Para que el pulsador indique con un '1' cuando se presiona se eligió que el mismo cerrara por positivo, utilizando un resistor de ''pull-down'' que mantuviera el '0'. Para el resistor de ''pull-down'' se eligió 33 kohms. A los fines de evitar posibles problemas al producirse un cortocircuito se decidió agregar una resistencia limitadora de 330 ohms.
+
+[[imagenes/Pulsador_circuito.png]]
+
+Se decidió dejar el conector fuera del bloque para que la traba pueda funcionar correctamente y sea más simple conectar y desconectar el cable.
+
+Se probaron dos configuraciones, una con el pulsador en el lateral largo del bloque y otra con el pulsador en el lateral corto.
+
+=Modelo terminado=
+
+[[imagenes/Pulsador_1_terminado_1.jpg]]
+
+[[imagenes/Pulsador_1_terminado_2.jpg]]
+
+=Detalles constructivos=
+
+==Modelo 1==
+
+[[imagenes/Pulsador_1_calado_1.jpg]]
+
+Calado para dejar lugar para el pulsador
+
+[[imagenes/Pulsador_1_agujero_1.jpg]]
+
+Agujero de 3,5 mm para el pulsador
+
+[[imagenes/Pulsador_1_agujeros_1.jpg]]
+
+Agujeros para el Molex KK 254
+
+[[imagenes/Pulsador_1_pulsador_1.jpg]]
+
+Pulsador con el resistor de 330 ohms soldado. Es más cómodo hacerlo antes de colocarlo dentro.
+
+[[imagenes/Pulsador_1_todo_1.jpg]]
+
+Ya soldados ambos resistores al conector.
+
+[[imagenes/Pulsador_1_sellado_1.jpg]]
+
+Sellado con ''glue gun''
+
+[[imagenes/Pulsador_1_T5_1.jpg]]
+
+Pieza T5 adaptada para poder usar como tapa, opcional.
+
+[[imagenes/Pulsador_1_con_T5_1.jpg]]
+
+Pulsador terminado, con una T5 adaptada y colocada.
+
+==Modelo 2==
+
+[[imagenes/Pulsador_1_e1_2.jpg]]
+
+Calado, agujereado y con el pulsador colocado y fijado con ''glue gun''
+
+[[imagenes/Pulsador_1_e2_2.jpg]]
+
+Resistores soldados.
+
+[[imagenes/Pulsador_1_e3_2.jpg]]
+
+Sellado.
+
+=Ejemplos de uso=
+
+# [[Leyendo un Pulsador]]
+# [[Vehículo de 3 ruedas con detección de colisión (Pulsador)]]
+
+
+
+
+
+
+
+
+
+
