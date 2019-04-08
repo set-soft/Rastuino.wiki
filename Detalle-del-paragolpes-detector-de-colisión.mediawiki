@@ -1,0 +1,79 @@
+Este accesorio complementa al [[Vehículo de 3 ruedas]].
+
+Su objetivo es detectar la colisión frontal del mismo. Para ello utiliza dos [[Bloque Pulsador]].
+
+El mismo se puede dividir en 3 bloques:
+
+=Bloque de anclaje=
+
+Conecta el bloque de sensado al vehículo. Se resolvió con 12 piezas T1.
+
+[[imagenes/Paragolpes_1_a_1.jpg]]
+
+Vista de frente.
+
+[[imagenes/Paragolpes_1_a_2.jpg]]
+
+Vista de atrás.
+
+[[imagenes/Paragolpes_1_a_3.jpg]]
+
+Presentado para colocar en el vehículo (al cual se agregaron las piezas necesarias para que encastre correctamente).
+
+[[imagenes/Paragolpes_1_a_4.jpg]]
+
+Ya incorporado al vehículo.
+
+=Bloque de sensado=
+
+Es el que posee los dos pulsadores. Al mismo tiempo es el apoyo de la pieza móvil del paragolpes.
+
+[[imagenes/Paragolpes_1_b_1.jpg]]
+
+Vista de frente.
+
+[[imagenes/Paragolpes_1_b_2.jpg]]
+
+Vista de atrás
+
+[[imagenes/Paragolpes_1_b_3.jpg]]
+
+Vista superior.
+
+[[imagenes/Paragolpes_1_b_4.jpg]]
+
+Vista inferior.
+
+[[imagenes/Paragolpes_1_b_5.jpg]]
+
+Acople con el bloque de anclaje.
+
+=Pieza Móvil=
+
+Esta es la pieza que recibe el impacto, se desplaza y presiona los pulsadores. El uso de piezas T7 y T8 en este bloque y el anterior permite un desplazamiento sin trabarse.
+
+[[imagenes/Paragolpes_1_c_1.jpg]]
+
+Vista superior.
+
+[[imagenes/Paragolpes_1_c_2.jpg]]
+
+Vista lateral.
+
+[[imagenes/Paragolpes_1_c_3.jpg]]
+
+Vista inferior.
+
+[[imagenes/Paragolpes_1_c_4.jpg]]
+
+Presentada en su lugar de uso.
+
+[[imagenes/Paragolpes_1_c_5.jpg]]
+
+Colocada en su posición final.
+
+
+
+
+
+
