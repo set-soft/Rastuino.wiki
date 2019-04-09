@@ -1,14 +1,14 @@
-==Objetivo==
+=Objetivo=
 
 Proveer de un sistema programable, capaz de leer sensores y accionar actuadores.
 
-==Requerimientos==
+=Requerimientos=
 
 Como la consigna del proyecto es usar Arduino este bloque debe estar basado en uno sistema compatible con Arduino.
 
 En los kits básicos de robótica es normal tener la posibilidad de controlar dos motores, que permite implementar un vehículo que avanza, retrocede y gira. Por lo que el controlador debería soportar al menos dos canales de motor.
 
-==Posibles tecnologías==
+=Posibles tecnologías=
 
 Una posibilidad consistiría en utilizar el controlador básico de Educabot (U$S 26) o FreeSensors (U$S 21). Ambos necesitan algún complemento para manejar motores y utilizan conectores RJ-11.
 
@@ -22,9 +22,9 @@ Educabot parece no resolver el problema de los motores en la placa base y lo dej
 
 Buscando placas en las tiendas especializadas en Arduino se pueden ver soluciones basadas en el L293D (U$S 4), el L298N (U$S 3,7) y el VNH2SP30 (U$S 13,4). El L293D es ampliamente usado, pero su uso es marginal ya que por especificación no soporta más de 600 mA y los motores de Rasti consumen esto de manera "normal" (con una hélice como carga), la corriente supera los 800 mA cuando se frenan (sin llegar a detenerlos). El L298N soporta 2 A y las placas lo usan con disipador, por lo que es más adecuado. El VNH2SP30 es una solución MOSFET que resulta muy eficiente, sin embargo es mucho más cara y trae otro problema: los motores y engranajes de Rasti normalmente funcionan con 1,5 o 3 V. Si se usa un L293 o un L298, que son bipolares, y los 6 o 7 V que se usaron para el Arduino los motores no reciben esos 6 o 7 V debido a que cae buena parte de la tensión en el driver. Usando el VNH2SP30 los motores se ven expuestos directamente a 6 o 7 V.
 
-==Implementaciones==
+=Implementaciones=
 
-===Rastuino NANO CPU v1===
+==Rastuino NANO CPU v1==
 
 Es una implementación basada en el Arduino NANO v3. En realidad en el clón económico que se consigue en el mercado local y que usa el adaptador USB CH340. Para manejar los motores se seleccionó el L298N por ser económico y robusto, aunque poco eficiente en términos de manejo de energía.
 
@@ -36,7 +36,7 @@ Para los motores se utilizaron conectores de 2 pines, pero más robustos, con se
 
 A todas las líneas de señal (no motores, ni Vcc, ni GND) disponibles al exterior se les agregó un resistor en serie de 330 ohms. La finalidad de este resistor es limitar la corriente de cortocircuito a 15 mA. Al mismo tiempo, si se desea encender un LED con una salida basta conectar el LED en forma directa, ya que la corriente resultante es del orden de 10 mA.
 
-El listado de materiales es:
+===Listado de materiales===
 
 {| class="wikitable"
 !Parte
@@ -81,7 +81,7 @@ El listado de materiales es:
 !
 |}
 
-Diagrama de conexiones:
+===Diagrama de conexiones===
 
 [[imagenes/Test_1.png]]
 
@@ -91,7 +91,7 @@ Foto del conjunto armado dentro de una caja hecha con Rasti:
 
 [[imagenes/Test_1_1.jpg]]
 
-====Asignación de pines====
+===Asignación de pines===
 
 {| class="wikitable"
 !Nombre
