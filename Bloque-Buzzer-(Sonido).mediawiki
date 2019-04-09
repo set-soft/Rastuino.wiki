@@ -4,6 +4,8 @@ Las indicaciones visuales básicas se pueden resolver con el [[Bloque LED]], per
 
 Arduino posee una función [https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/ tone] de fácil utilización. Para su funcionamiento es necesario algún tipo de trasductor sonoro. El objetivo de este bloque es proveerlo.
 
+Este es el bloque equivalente a [https://sites.google.com/site/freesensors/actuadores/buzzer?authuser=0 Buzzer] de FreeSensors.
+
 =Detalles de diseño=
 
 En los [https://www.arduino.cc/en/Tutorial/ToneMelody?from=Tutorial.Tone ejemplos de la función tone] sugiere la conexión de un parlante o buzzer en forma directa a una salida del Arduino. Incluso hay ejemplos que hablan de un parlante de 8 ohms. Este uso de las salidas del Arduino es claramente abusivo ya que la corriente exigida es de 625 mA (40 mA básicos según [https://www.tomsonelectronics.com/blogs/news/arduino-nano-v3-0-specification especificación], lo que coincide con la hoja de datos del ATmega 328).
