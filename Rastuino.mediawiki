@@ -38,6 +38,7 @@ La siguiente es una lista de sub-sistemas encarados:
 # [[CPU de control]]
 # [[Bloque LED]]
 # [[Bloque Pulsador]]
+# [[Bloque Buzzer (Sonido)]]
 
 =Ejemplos de uso=
 
