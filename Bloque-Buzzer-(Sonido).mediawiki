@@ -1,0 +1,46 @@
+=Descripción=
+
+Las indicaciones visuales básicas se pueden resolver con el [[Bloque LED]], pero en muchos casos es necesario realizar indicaciones sonoras. El objetivo de este bloque es resolver ese tipo de indicaciones.
+
+Arduino posee una función [https://www.arduino.cc/reference/en/language/functions/advanced-io/tone/ tone] de fácil utilización. Para su funcionamiento es necesario algún tipo de trasductor sonoro. El objetivo de este bloque es proveerlo.
+
+=Detalles de diseño=
+
+En los [https://www.arduino.cc/en/Tutorial/ToneMelody?from=Tutorial.Tone ejemplos de la función tone] sugiere la conexión de un parlante o buzzer en forma directa a una salida del Arduino. Incluso hay ejemplos que hablan de un parlante de 8 ohms. Este uso de las salidas del Arduino es claramente abusivo ya que la corriente exigida es de 625 mA (40 mA básicos según [https://www.tomsonelectronics.com/blogs/news/arduino-nano-v3-0-specification especificación], lo que coincide con la hoja de datos del ATmega 328).
+
+Por otro lado las salidas del Rastuino están limitadas a 20 mA con el propósito de evitar daños. Por lo que es indispensable utilizar algún tipo de amplificación.
+
+Para reducir la corriente se puede utilizar un [https://en.wikipedia.org/wiki/Buzzer buzzer] ([https://es.wikipedia.org/wiki/Zumbador zumbador]) de 16 ohms, de uso común en PCs para reemplazar a los antiguos parlantitos. Esto nos deja con una corriente del orden de 313 mA.
+
+Para manejar estas corrientes lo mejor es usar un transistor MOSFET de canal N. Sin embargo no son los más fáciles de conseguir. Un transistor NPN como el [https://www.onsemi.com/pub/Collateral/BC337-D.PDF BC337] es una solución posible (Ic máx 800 mA).
+
+En nuestro caso no es necesario limitar la corriente de base, ya que los 330 ohms que están dentro del módulo de [[CPU de control|CPU]] cumplen con esa función.
+
+Por lo que el siguiente circuito es suficiente:
+
+[[imagenes/Buzzer_circuito.png]]
+
+=Detalles constructivos=
+
+Se utilizó un buzzer rescatado de una computadora vieja.
+
+[[imagenes/Buzzer_Calado.jpg]]
+
+Pieza T1 calada para dejar espacio para el transistor y el conector.
+
+[[imagenes/Buzzer_AgujerosBuzzer.jpg]]
+
+Agujeros para pasar los cables del buzzer.
+
+[[imagenes/Buzzer_AgujerosConector.jpg]]
+
+Agujeros para pasar los pines del conector Molex.
+
+[[imagenes/Buzzer_Armado.jpg]]
+
+Componentes soldados.
+
+[[imagenes/Buzzer_Sellado.jpg]]
+
+Sellado con ''glue gun''
+
