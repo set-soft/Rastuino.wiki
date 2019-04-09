@@ -91,5 +91,41 @@ Foto del conjunto armado dentro de una caja hecha con Rasti:
 
 [[imagenes/Test_1_1.jpg]]
 
+====Asignación de pines====
+
+{| class="wikitable"
+!Nombre
+!Código
+!Pin
+|-
+!Salida 1||SAL1||10
+|-
+!Salida 2||SAL2||9
+|-
+!Salida 3||SAL3||6
+|-
+!Salida 4||SAL4||18
+|-
+!Entrada 1||ENT1||14
+|-
+!Entrada 2||ENT2||15
+|-
+!Entrada 3||ENT3||16
+|-
+!Entrada 4||ENT4||19
+|-
+!Motor IN1||IN1||2
+|-
+!Motor IN2||IN2||4
+|-
+!Motor ENA||ENA||3
+|-
+!Motor IN3||IN3||7
+|-
+!Motor IN4||IN4||17
+|-
+!Motor ENB||ENB||5
+|-
+|}
 
 
