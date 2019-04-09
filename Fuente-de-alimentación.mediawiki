@@ -1,8 +1,8 @@
-==Objetivo==
+=Objetivo=
 
 Proveer la alimentación necesaria para el sistema de control y los periféricos.
 
-==Requerimientos==
+=Requerimientos=
 
 El sistema de control está basado en Arduino, por lo que la tensión de alimentación debe ser de al menos 6,2 V (5 V más la caída del LDO que es 1,2 V típico).
 
@@ -10,7 +10,7 @@ Como esta fuente debe alimentar a no menos de 2 motores del sistema Rasti la mis
 
 Es deseable que sea portátil y liviana, para poder incorporarse al sistema constructivo, y no ser necesario cables que "aten" al diseño construido.
 
-==Posibles tecnologías==
+=Posibles tecnologías=
 
 Una opción muy simple es usar 5 (para lograr 7,5 V, 4 es posible, aunque funcionaría marginalmente) pilas AA alcalinas. El problema con esta solución es que las pilas se descargan más o menos rápido y son costosas de reponer. Sin mencionar la contaminación generada. Es una solución barata al corto plazo (aprox. U$S 2,5 + portapilas), pero cara en el largo plazo. Estas pilas tienen una capacidad que va de entre 2550 y 3000 mAh, pudiendo totalizar entre 19 y 22,5 Wh.
 
@@ -18,13 +18,15 @@ Otra es utilizar 6 (para lograr 7,2 V, 5 es marginal) pilas AA recargables de Ni
 
 La tercer opción es utilizar celdas de Li-ion, en particular las populares 18650. Esta es una solución muy liviana. Las celdas 18650 de calidad son caras (cerca de U$S 12 c/u), pero existen alternativas económicas que parecen dar resultados aceptables por menos de la mitad de precio. La tensión nominal de una celda es de 3,7 V, por lo que no provee suficiente tensión como para poder alimentar un Arduino. Una posible solución sería utilizar dos celdas. Otra solución es utilizar una fuente elevadora de tensión. Esta última solución es mucho más económica de lo que parece. La capacidad de estas pilas es muy variable y sólo se puede confiar en lo declarado por las primeras marcas, las genéricas entregan 1/5 o menos de lo declarado. Es común encontrar pilas entre 2000 y 3000 mAh, una única celda tiene así entre 7,4 y 11 Wh. Bastante menos que las otras dos soluciones.
 
-==Implementaciones==
+=Implementaciones=
 
-===Rastuino Power v1===
+==Rastuino Power v1==
 
 Es una implementación basada en una única celda de Li-ion. Esta fuente incorpora un cargador USB y elevador de tensión ajustable, de manera tal que es posible configurarla para entregar una tensión constante, aún cuando la tensión de la pila vaya cayendo.
 
 Incluye un cargador de batería usando USB (conector micro-USB).
+
+===Listado de materiales===
 
 Los componentes utilizados fueron los que se conseguían en las tiendas locales dedicadas a Arduino, resultando varios de ellos muy económicos. Los componentes usados son:
 
@@ -55,6 +57,8 @@ Los componentes utilizados fueron los que se conseguían en las tiendas locales 
 !8,95||
 |}
 
+===Detalles===
+
 Según lo indicado por el proveedor del step-up esta fuente puede entregar 2 A, y hasta 24 V. Para nuestra aplicación es conveniente ajustar el preset (azul) para que entregue una tensión entre 6,5 y 7 V.
 
 El cargador de batería puede entregar hasta 1 A, aunque lo común es que los puertos USB (y por ello muchos cargadores) estén limitados (por norma) a 0,5 A. Esto hace que la carga pueda tomar unas horas.
@@ -63,7 +67,7 @@ La pila es "UltraFire", esta es una marca [https://batterybro.com/blogs/18650-wh
 
 El conjunto final es compacto y liviano, ofreciendo una autonomía razonable y la comodidad de carga usando USB. Adicionalmente la tensión de salida es estable, aún cuando la batería se descargue a niveles bastante bajos. Esto no sucede con soluciones que no incorporen un regulador.
 
-Diagrama de conexiones:
+===Diagrama de conexiones===
 
 [[imagenes/Power_1.png]]
 
