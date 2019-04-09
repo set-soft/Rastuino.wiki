@@ -1,12 +1,12 @@
-==¿Qué es Rastuino?==
+=¿Qué es Rastuino?=
 
 Rastuino es un conjunto de bloques electrónicos, basados en Arduino, cuyo objetivo es poder integrarse con el sistema de armado en bloques [http://www.rasti.com.ar/ Rasti].
 
-==¿Por qué Rasti?==
+=¿Por qué Rasti?=
 
 Porque es lo que tuve de niño, y es lo que tiene mi hijo.
 
-==Motivación y objetivo del proyecto==
+=Motivación y objetivo del proyecto=
 
 La principal motivación de este proyecto es enseñarle algo de robótica a mi hijo de 10 años. Mi dedicación a este proyecto dependerá de cuánto le guste a mi hijo.
 
@@ -14,7 +14,7 @@ El costo en Argentina de un kit de robótica básico es de unos U$S 100, un tant
 
 La idea de integrarlo con Rasti es poder utilizar los motores, reductoras, engranajes, etc. que ya poseemos y poder tener libertad de construir todo tipo de formas.
 
-==¿No hay nada hecho?==
+=¿No hay nada hecho?=
 
 ¡Claro que sí!
 
@@ -26,7 +26,7 @@ Así mismo hay varios sistemas modulares basados en Arduino, que si bien no inte
 
 Por lo que este proyecto dista mucho de ser original. Es simplemente "otra posible solución", con sus ventajas y desventajas. Como ingeniero en electrónica me gusta experimentar y buscar soluciones alternativas.
 
-==Bloques constructivos==
+=Bloques constructivos=
 
 Todo sistema más o menos complejo se compone de sub-sistemas más simples. Siendo Rastuino un sistema modular es lógico que esté compuesto por varios sub-sistemas. 
 
@@ -39,7 +39,7 @@ La siguiente es una lista de sub-sistemas encarados:
 # [[Bloque LED]]
 # [[Bloque Pulsador]]
 
-==Ejemplos de uso==
+=Ejemplos de uso=
 
 # [[Encendiendo un LED]]
 # [[Encendiendo 3 LEDs]]
