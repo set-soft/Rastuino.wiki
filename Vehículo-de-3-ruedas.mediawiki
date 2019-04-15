@@ -33,6 +33,16 @@ La caja de la derecha, con tapa amarilla, es la [[CPU-de-control#Rastuino_NANO_C
 
 [https://youtu.be/SOHYdWvbBzQ Video del triciclo en movimiento]
 
+=Detalles constructivos=
+
+==Rueda loca==
+
+Se intentó resolverla con el mismo sistema Rasti, sin embargo esto tiene algunas dificultades:
+
+# El eje tiene juego y por lo tanto la rueda no queda completamente "vertical" (normal al suelo)
+# Las ruedas T40/T41 son grandes, pero eso ayuda a que el vehículo vaya derecho. Más teniendo en cuenta que la rueda no está perfectamente en el medio, ya que el vehículo tiene el ancho de una T47 (número par de encastres). Pruebas con ruedas T37/T38 mostraron una trayectoria curva.
+# Esta solución necesita que sobre las ruedas no se recargue mucho peso, sino no giran fácilmente y los giros tardan un tiempo demasiado aleatorio. En este modelo no hay problemas, pero cuando se agregó un [[Detalle del paragolpes detector de colisión|paragolpes]] comenzó a mostrar problemas de giros erráticos. Por lo que fue necesario llevar más atrás el centro de gravedad del modelo.
+
 =Código=
 
 Este triciclo puede controlarse utilizando el L298N que incluye la CPU. Los siguientes son ejemplos de pruebas realizadas:
