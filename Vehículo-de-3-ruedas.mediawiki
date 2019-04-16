@@ -41,7 +41,11 @@ Se intentó resolverla con el mismo sistema Rasti, sin embargo esto tiene alguna
 
 # El eje tiene juego y por lo tanto la rueda no queda completamente "vertical" (normal al suelo)
 # Las ruedas T40/T41 son grandes, pero eso ayuda a que el vehículo vaya derecho. Más teniendo en cuenta que la rueda no está perfectamente en el medio, ya que el vehículo tiene el ancho de una T47 (número par de encastres). Pruebas con ruedas T37/T38 mostraron una trayectoria curva.
-# Esta solución necesita que sobre las ruedas no se recargue mucho peso, sino no giran fácilmente y los giros tardan un tiempo demasiado aleatorio. En este modelo no hay problemas, pero cuando se agregó un [[Detalle del paragolpes detector de colisión|paragolpes]] comenzó a mostrar problemas de giros erráticos. Por lo que fue necesario llevar más atrás el centro de gravedad del modelo.
+# Esta solución necesita que sobre la "rueda loca" no se recargue mucho peso, sino no gira fácilmente y los giros tardan un tiempo demasiado aleatorio. En este modelo no hay problemas, pero cuando se agregó un [[Detalle del paragolpes detector de colisión|paragolpes]] comenzó a mostrar problemas de giros erráticos. Por lo que fue necesario llevar más atrás el centro de gravedad del modelo.
+
+==Polaridad de los motores==
+
+La salida de ''Motor 1'' (ver [[CPU-de-control#Asignacin_de_pines|Asignación de pines]]) se usa para el motor de la ''derecha'' (mirando el modelo desde atrás, como si estuviésemos sentados en él). El cable rojo se conecta al blanco del motor de Rasti, y el negro al azul.
 
 =Código=
 
