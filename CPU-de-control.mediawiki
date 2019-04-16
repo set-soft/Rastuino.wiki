@@ -131,4 +131,10 @@ Foto del conjunto armado dentro de una caja hecha con Rasti:
 |-
 |}
 
+===Cosas a mejorar===
+
+# La ENT4 probablemente sea mejor reservarla para I²C. Habría que ver el conector.
+# Sería muy interesante poder medir la tensión de batería con A6 o A7.
+# Usar D3 para ENA tiene el problema que la función tone interfiere con el motor.
+
 
