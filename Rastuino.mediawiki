@@ -39,6 +39,7 @@ La siguiente es una lista de sub-sistemas encarados:
 # [[Bloque LED]]
 # [[Bloque Pulsador]]
 # [[Bloque Buzzer (Sonido)]]
+# [[Bloque LDR (Luz)]]
 
 =Ejemplos de uso=
 
