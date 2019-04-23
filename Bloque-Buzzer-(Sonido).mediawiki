@@ -46,3 +46,8 @@ Componentes soldados.
 
 Sellado con ''glue gun''
 
+=Ejemplos de uso=
+
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/Buzzer_1 Ejemplo de un tono simple]
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/Buzzer_2 Ejemplo de un tono simple con la biblioteca]
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/StarWars_1 La Marcha Imperial de la Guerra de las Galaxias]
