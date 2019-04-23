@@ -22,4 +22,5 @@ Para mayor detalle del paragolpes ver: [[Detalle del paragolpes detector de coli
 
 =Código=
 
-# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/Motor_7 Avanzar hasta detectar colisión]
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/Motor_7/Motor_7.ino Avanzar hasta detectar colisión]
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/Motor_8/Motor_8.ino Avanzar hasta detectar colisión, hace sonar el buzzer]
