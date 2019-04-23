@@ -36,3 +36,7 @@ Agujeros para pasar los pines del conector Molex.
 
 Componentes soldados. Luego se fijaron los componentes con ''glue gun''
 
+=Ejemplos de uso=
+
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/LDR_1/LDR_1.ino Ejemplo de LDR con LED (inversamente proporcional)]
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/LDR_2/LDR_2.ino Ejemplo de LDR con LED (inversamente proporcional) con la biblioteca]
