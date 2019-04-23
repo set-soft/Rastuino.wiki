@@ -1,0 +1,38 @@
+=Descripción=
+
+Un bloque interesante es el sensor de luz ambiente. Este nos permite hacer modelos que reaccionen a la iluminación. Una forma barata de implementarlo es mediante un [https://es.wikipedia.org/wiki/Fotorresistor fotorresistor] o [https://en.wikipedia.org/wiki/Photoresistor LDR] (del inglés light-dependent resistor).
+
+Este es el bloque equivalente al [https://sites.google.com/site/freesensors/sensores/ldr Sensor de Luz resistivo] de FreeSensors.
+
+=Detalles de diseño=
+
+Si bien existen muchos LDRs diferentes la realidad es que en las casas especializadas en Arduino se consiguen unos genéricos que son muy económicos, aunque poseen una enorme dispersión. Yo usé unos que compré en [https://candy-ho.com/producto/fotorresistencias-ldr-5mm-sensor-de-luz-arduino-fotoresistor/ Candy-HO] por menos de U$S 0,2.
+
+Varias páginas de internet dan recomendaciones sobre el uso de estos LDRs (por ejemplo [https://www.luisllamas.es/medir-nivel-luz-con-arduino-y-fotoresistencia-ldr/ 1] y [https://components101.com/ldr-datasheethttps://components101.com/ldr-datasheet 2]). En todos los casos recomiendan implementar un divisor resistivo entre el LDR y 10 kohms.
+
+El LDR puede ir del lado de Vcc o gnd, la ventaja de colocarlo del lado de Vcc es que a mayor luz se tiene menor resistencia, y por ende una lectura mayor en el A/D. Por esta razón se seleccionó esta configuración:
+
+[[imagenes/LDR_circuito.png]]
+
+=Modelo terminado=
+
+[[imagenes/LDR_Final.jpg]]
+
+=Detalles constructivos=
+
+[[imagenes/LDR_Calado.jpg]]
+
+Pieza T1 calada para dejar espacio para el conector.
+
+[[imagenes/LDR_Agujeros_1.jpg]]
+
+Agujeros para el LDR (4 mm de distancia aprox.).
+
+[[imagenes/LDR_Agujeros_2.jpg]]
+
+Agujeros para pasar los pines del conector Molex.
+
+[[imagenes/LDR_Soldado.jpg]]
+
+Componentes soldados. Luego se fijaron los componentes con ''glue gun''
+
