@@ -1,0 +1,20 @@
+=Introducción=
+
+Basándonos en el [[Vehículo de 3 ruedas con detección de colisión (Pulsador)]] le agregamos la acción de retroceder y girar cada vez que detectara colisión. De esta manera el vehículo puede recuperarse de varias situaciones de colisión.
+
+El problema con el que nos topamos fue que la versión del vehículo con paragolpes tiene problemas para girar ya que el peso del paragolpes sobre la rueda de giro (rueda loca) entorpece su giro. Para resolverlo se optó por mover el centro de gravedad del vehículo a las ruedas traseras. Se observó que no conviene colocar las ruedas de tracción demasiado atrás ya que eso trae otros problemas de giro (brazo de palanca muy largo).
+
+=Modelo=
+
+[[imagenes/Triciclo_v1p_2_1.jpg]]
+
+[[imagenes/Triciclo_v1p_2_2.jpg]]
+
+[[imagenes/Triciclo_v1p_2_3.jpg]]
+
+[[imagenes/Triciclo_v1p_2_4.jpg]]
+
+
+=Código=
+
+# [https://github.com/set-soft/Rastuino/tree/master/soft/v1/Motor_11/Motor_11.ino Avanzar hasta detectar colisión, retroceder, girar y volver a avanzar]
