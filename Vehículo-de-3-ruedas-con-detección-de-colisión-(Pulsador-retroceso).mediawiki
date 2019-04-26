@@ -14,6 +14,11 @@ El problema con el que nos topamos fue que la versión del vehículo con paragol
 
 [[imagenes/Triciclo_v1p_2_4.jpg]]
 
+<a href="https://youtu.be/LyM2WYqP-1E">
+[[imagenes/video_triciclo_2.jpg]]
+</a>
+
+[https://youtu.be/LyM2WYqP-1E Video del triciclo en movimiento]
 
 =Código=
 
