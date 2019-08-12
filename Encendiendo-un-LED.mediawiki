@@ -1,3 +1,5 @@
+=Sketch básico=
+
 Una tarea muy simple es tratar de encender un LED. Si es la primera vez que usamos Arduino lo más recomendable es seguir un tutorial y usar el ejemplo que se encuentra en el menú <code>Archivos | Ejemplos | 01.Basics | Blink</code>. Este ejemplo hace destellar el LED interno del Arduino NANO.
 
 Como siguiente tarea podemos conectar un LED en el primer puerto de la [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]]. El positivo se conecta al pin 1 y el negativo al pin 2 (ver [[Conectores#Salidas_digitales|Conectores]]). Podemos utilizar el [[Bloque LED]].
@@ -25,4 +27,33 @@ void loop()
 }
 </pre>
 
+=Sketch con la biblioteca=
+
+Para utilizar la biblioteca es necesario incluir ''Rastuino.h''. Para inicializar todos los puertos del Rastuino basta con llamar a la función ''Inicializar'' desde ''setup''. Cuando usamos la biblioteca no es necesario saber a que pin del Nano está conectada cada salida, simplemente usamos el número 1 para la primer salida (SAL1) (ver [[CPU-de-control#Rastuino_NANO_CPU_v1|CPU]] y [[Conectores#Salidas_digitales|Conectores]]). Las funciones ''Encender'' y ''Apagar'' se pueden usar para encender o apagar un LED. El código quedaría:
+
+<pre>
+/*
+  Ejemplo básico para destellar un LED usando la biblioteca de Rastuino.
+  Un bloque LED debe estar conectado a la SAL1.
+*/
+
+#include <Rastuino.h>
+
+void setup() 
+{
+ Inicializar();
+}
+
+void loop() 
+{
+ Encender(1);
+ EsperarMilis(500);
+ Apagar(1);
+ EsperarMilis(500);
+} 
+</pre>
+
+=Usando ArduBlock=
+
+=Otros ejemplos similares=
 Otros ejemplos similares los podemos encontrar en: [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Destello_1/Destello_1.ino Destello 1] y [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Destello_2/Destello_2.ino Destello 2].
