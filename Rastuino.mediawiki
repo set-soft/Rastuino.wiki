@@ -49,6 +49,20 @@ Como está basado en un Arduino Nano se utilizan las herramientas normales de Ar
 # Usar Sketch, pero con la ayuda de la biblioteca [https://github.com/set-soft/Rastuino/releases Rastuino]
 # Utilizar un lenguaje gráfico conocido como [http://blog.ardublock.com/ Ardublock]. El soporte para Rastuino usando Ardublock se puede descargar [https://github.com/set-soft/ardublock/releases acá]
 
+==Biblioteca Rastuino==
+
+La biblioteca se instala de manera similar a cualquier otra biblioteca de Arduino. Esto depende del tipo de sistema operativo que usemos y de la versión de la IDE de Arduino. Para saber donde instalarlo podemos consultar el menú ''Archivo|Preferencias'' donde dice ''Localización del proyecto''. A modo de ejemplo en mi sistema dice ''/home/salvador/Arduino'', por lo que deberemos descomprimir el archivo ZIP que contiene la biblioteca en ''/home/salvador/Arduino/libraries''
+
+El ZIP que contiene la biblioteca puede descargarse de [https://github.com/set-soft/Rastuino/releases acá].
+
+Una vez instalada la biblioteca podemos utilizarla incluyendo el encabezado ''Rastuino.h''
+
+==Ardublock para Rastuino==
+
+Ardublock se instala como una ''herramienta'' (tool) de Arduino. Como primer paso deberemos instalar la biblioteca Rastuino, como se describe en el punto anterior. Luego descargamos Ardublock de [https://github.com/set-soft/ardublock/releases acá]. Finalmente copiamos el archivo JAR a la carpeta ''tools/ArduBlockTool/tool'' (creando las carpetas necesarias) dentro de la carpeta de proyectos de nuestro Arduino. Si seguimos con el ejemplo anterior esto sería en ''/home/salvador/Arduino/tools/ArduBlockTool/tool''
+
+Una vez hecho esto tendremos una entrada ''ArduBlock'' en el menú de ''Herramientas'' de la IDE de Arduino.
+
 =Ejemplos de uso=
 
 # [[Encendiendo un LED]]
