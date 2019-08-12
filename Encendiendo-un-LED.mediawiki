@@ -55,5 +55,30 @@ void loop()
 
 =Usando ArduBlock=
 
+En el menú ''Herramientas|ArduBlock'' encontraremos a la interfaz gráfica para programar usando [http://web.mit.edu/mitstep/openblocks.html OpenBlocks]. Al comenzar estará colocado un bloque ''bucle''. No es necesario agregar ninguna inicialización, basta con seleccionar los bloques desde la sección ''Rastuino'', arrastrarlos y soltarlos dentro del ''bucle''. Las demoras están en ''Control''. El código en bloques sería:
+
+[[imagenes/Destello_6.png]]
+
+Lo cual genera el siguiente código en Sketch:
+
+<pre>
+#include <Rastuino.h>
+
+void setup()
+{
+  Inicializar();
+}
+
+void loop()
+{
+  Encender(1);
+  delay( 500 );
+  Apagar(1);
+  delay( 500 );
+}
+</pre>
+
+Con el botón ''Cargar a Arduino'' se compila y transfiere a nuestro Rastuino.
+
 =Otros ejemplos similares=
 Otros ejemplos similares los podemos encontrar en: [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Destello_1/Destello_1.ino Destello 1] y [https://github.com/set-soft/Rastuino/blob/master/soft/v1/Destello_2/Destello_2.ino Destello 2].
