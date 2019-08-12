@@ -41,6 +41,14 @@ La siguiente es una lista de sub-sistemas encarados:
 # [[Bloque Buzzer (Sonido)]]
 # [[Bloque LDR (Luz)]]
 
+=Programación=
+
+Como está basado en un Arduino Nano se utilizan las herramientas normales de Arduino. Sin embargo en esta Wiki se muestran tres variantes de trabajo:
+
+# Programar en forma directa usando [https://www.arduino.cc/en/Tutorial/Sketch Sketch]
+# Usar Sketch, pero con la ayuda de la biblioteca [https://github.com/set-soft/Rastuino/releases Rastuino]
+# Utilizar un lenguaje gráfico conocido como [http://blog.ardublock.com/ Ardublock]. El soporte para Rastuino usando Ardublock se puede descargar [https://github.com/set-soft/ardublock/releases acá]
+
 =Ejemplos de uso=
 
 # [[Encendiendo un LED]]
